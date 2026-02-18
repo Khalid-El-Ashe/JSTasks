@@ -1,0 +1,39 @@
+body {
+  background-color: rgb(30, 0, 70);
+  font-family: "Rubik", sans-serif;
+}
+.task {
+  display: flex;
+  background-color: white;
+  padding: 4px;
+  border-bottom: solid 1px black;
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.done {
+  background-color: rgb(158, 253, 195);
+}
+
+.task:hover {
+  box-shadow: 0px 3px 15px rgba(97, 97, 97, 0.845);
+}
+
+.tasks-table {
+  width: 60%;
+  background-color: rgb(239, 239, 239);
+  margin-top: 130px;
+}
+
+button {
+  border: none;
+  font-size: 20px;
+  box-shadow: 0px 3px 5px rgba(168, 168, 168, 0.38);
+}
+
+/* make the button circular */
+button.circuler {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  line-height: 0;
+}

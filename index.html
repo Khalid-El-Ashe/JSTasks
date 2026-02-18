@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- Style-CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- External Library -->
+    <!-- Google-Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google-Icons -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+  </head>
+  <body>
+    <div style="direction: rtl">
+      <!-- Start Center-Div -->
+      <div style="display: flex; justify-content: center; align-items: center">
+        <!-- Start Tasks Table -->
+        <div class="tasks-table">
+          <!-- Start Header -->
+          <div
+            style="
+              width: 100%;
+              text-align: center;
+              background-color: blueviolet;
+              padding-top: 8px;
+              padding-bottom: 8px;
+            "
+          >
+            <h1 style="color: white; display: inline">مهامي</h1>
+            <button
+              id="addNewTask"
+              class="circuler"
+              style="float: right; margin-right: 10px; background: white"
+            >
+              <span class="material-symbols-outlined"> add </span>
+            </button>
+          </div>
+          <!-- End Header -->
+
+          <!-- Start Tasks -->
+          <div id="tasks" style="padding: 20px">
+            <!-- task -->
+            <div class="task" style="margin-bottom: 10px">
+              <!-- Start Tasks Info -->
+              <div style="width: 70%">
+                <h2>قراءة كتاب</h2>
+                <div>
+                  <span class="material-symbols-outlined"> calendar_month </span
+                  ><span>07/10/2023</span>
+                </div>
+              </div>
+              <!-- End Tasks Info -->
+
+              <!-- Start Tasks Actions -->
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  width: 20%;
+                "
+              >
+                <button
+                  class="circuler"
+                  style="background-color: rgba(114, 0, 0); color: white"
+                >
+                  <span class="material-symbols-outlined"> delete </span>
+                </button>
+                <button
+                  class="circuler"
+                  style="background-color: rgb(18, 101, 18); color: white"
+                >
+                  <span class="material-symbols-outlined"> check </span>
+                </button>
+                <button
+                  class="circuler"
+                  style="background-color: rgb(45, 45, 117); color: white"
+                >
+                  <span class="material-symbols-outlined"> edit </span>
+                </button>
+              </div>
+              <!-- End Tasks Actions -->
+            </div>
+            <!-- task -->
+          </div>
+          <!-- End Tasks -->
+        </div>
+        <!-- End Tasks Table -->
+      </div>
+      <!-- End Center-Div  -->
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
